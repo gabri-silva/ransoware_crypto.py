@@ -1,0 +1,3 @@
+Seus arquivos foram criptografados!
+Envie 1 Bitcoin para descriptografar seus dados até 00:00 (meia noite)
+ Após o envio você receberá a chave de decriptação
